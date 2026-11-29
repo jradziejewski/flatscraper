@@ -14,6 +14,10 @@
   "Powstańców Śląskich",
   null
  ],
+ "nieruchomosci:27124237": [
+  "Jesionowa",
+  null
+ ],
  "nieruchomosci:27125081": null,
  "nieruchomosci:27144192": [
   "Ryszarda Wagnera",
@@ -109,6 +113,18 @@
  "otodom:68683237": null,
  "otodom:68684170": [
   "Żywiecka",
+  null
+ ],
+ "otodom:68684910": [
+  "Adama Jerzego Czartoryskiego",
+  "3"
+ ],
+ "otodom:68685255": [
+  "Piastowska",
+  null
+ ],
+ "otodom:68685715": [
+  "Maślicka",
   null
  ]
 }
