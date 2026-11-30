@@ -9,6 +9,10 @@
   "Księcia Witolda",
   null
  ],
+ "morizon:mzn2048462543": [
+  "Junacka",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081942": [
   "Powstańców Śląskich",
@@ -32,33 +36,10 @@
  "olx:1096207066": null,
  "olx:1097765686": null,
  "olx:1103575994": null,
- "otodom:68658625": null,
- "otodom:68659569": [
-  "Rychtalska",
-  "24"
- ],
- "otodom:68660098": [
-  "Sztabowa",
-  null
- ],
- "otodom:68660515": [
-  "Mińska",
-  null
- ],
- "otodom:68660517": null,
- "otodom:68660521": [
-  "Żmigrodzka",
-  null
- ],
- "otodom:68661576": [
-  "Ryszarda Wagnera",
-  null
- ],
  "otodom:68662418": null,
  "otodom:68663019": null,
  "otodom:68665738": null,
  "otodom:68666311": null,
- "otodom:68668024": null,
  "otodom:68668077": [
   "Jedności Narodowej",
   null
@@ -126,5 +107,6 @@
  "otodom:68685715": [
   "Maślicka",
   null
- ]
+ ],
+ "otodom:68685944": null
 }
