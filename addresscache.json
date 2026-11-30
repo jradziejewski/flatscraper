@@ -36,7 +36,6 @@
  "olx:1096207066": null,
  "olx:1097765686": null,
  "olx:1103575994": null,
- "otodom:68662418": null,
  "otodom:68663019": null,
  "otodom:68665738": null,
  "otodom:68666311": null,
@@ -108,5 +107,36 @@
   "Maślicka",
   null
  ],
- "otodom:68685944": null
+ "otodom:68685944": null,
+ "otodom:68687236": null,
+ "otodom:68687526": [
+  "Ignacego Chrzanowskiego",
+  null
+ ],
+ "otodom:68687951": [
+  "Stacha Świstackiego",
+  null
+ ],
+ "otodom:68688304": [
+  "Bolesława Krzywoustego",
+  null
+ ],
+ "otodom:68688752": [
+  "Sokolnicza",
+  null
+ ],
+ "otodom:68689338": [
+  "Sokolnicza",
+  null
+ ],
+ "otodom:68689748": null,
+ "otodom:68689786": null,
+ "otodom:68690005": [
+  "Obornicka",
+  null
+ ],
+ "otodom:68690049": [
+  "Stanisława Więckowskiego",
+  "31"
+ ]
 }
