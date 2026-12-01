@@ -55,6 +55,10 @@
   51.107435,
   17.124253
  ],
+ "wrocław|ameriga vespucciego|20": [
+  51.107108,
+  17.123311
+ ],
  "wrocław|andrzeja frycza-modrzewskiego": [
   51.111916,
   17.04268
@@ -405,6 +409,10 @@
   51.111566,
   17.009038
  ],
+ "wrocław|braniborska|68": [
+  51.111332,
+  17.008925
+ ],
  "wrocław|braniborska|70": [
   51.111495,
   17.008475
@@ -568,6 +576,10 @@
  "wrocław|cynamonowa": [
   51.176399,
   17.005513
+ ],
+ "wrocław|cynamonowa|11": [
+  51.176168,
+  16.997158
  ],
  "wrocław|czarnieckiego": [
   51.115917,
@@ -933,6 +945,10 @@
   51.099933,
   17.040979
  ],
+ "wrocław|generała jana henryka dąbrowskiego|32": [
+  51.099859,
+  17.042706
+ ],
  "wrocław|generała jana henryka dąbrowskiego|34a": [
   51.099292,
   17.042382
@@ -995,6 +1011,10 @@
  "wrocław|generała władysława sikorskiego|3r": [
   51.113959,
   17.022609
+ ],
+ "wrocław|gersona": [
+  51.103154,
+  17.112683
  ],
  "wrocław|giserska": [
   51.080636,
@@ -1128,6 +1148,10 @@
  "wrocław|górnicza": [
   51.133555,
   16.956578
+ ],
+ "wrocław|głogowska": [
+  51.115156,
+  17.002642
  ],
  "wrocław|głogowska|2": [
   51.115561,
@@ -1298,6 +1322,10 @@
   51.144863,
   17.131032
  ],
+ "wrocław|inflancka|1": [
+  51.145731,
+  17.131389
+ ],
  "wrocław|inflancka|17": [
   51.143812,
   17.128929
@@ -1377,6 +1405,10 @@
  "wrocław|jana władysława dawida|8": [
   51.094596,
   17.03925
+ ],
+ "wrocław|jantarowa": [
+  51.093219,
+  17.011928
  ],
  "wrocław|januszowicka": [
   51.084515,
@@ -1769,6 +1801,10 @@
   51.127953,
   17.114867
  ],
+ "wrocław|kowarzyka": [
+  51.158238,
+  17.042536
+ ],
  "wrocław|kozanowska": [
   51.138001,
   16.97931
@@ -1784,6 +1820,10 @@
  "wrocław|kościańska": [
   51.143292,
   16.882393
+ ],
+ "wrocław|kościańska|29": [
+  51.142713,
+  16.886532
  ],
  "wrocław|kościuszki": [
   51.100169,
@@ -2148,6 +2188,10 @@
   51.116992,
   17.005212
  ],
+ "wrocław|lubińska|4": [
+  51.114946,
+  17.004522
+ ],
  "wrocław|lubomierska": [
   51.16776,
   16.897612
@@ -2356,6 +2400,10 @@
   51.118165,
   17.02411
  ],
+ "wrocław|mieszczańska|17": [
+  51.11899,
+  17.024793
+ ],
  "wrocław|mieszczańska|31": [
   51.120658,
   17.023937
@@ -2388,6 +2436,10 @@
  "wrocław|mińska": [
   51.099833,
   16.941395
+ ],
+ "wrocław|mińska|58c": [
+  51.104235,
+  16.945223
  ],
  "wrocław|mińska|58e": [
   51.104402,
@@ -2473,6 +2525,10 @@
   51.04925,
   17.020795
  ],
+ "wrocław|nenckiego": [
+  51.053269,
+  17.023384
+ ],
  "wrocław|niedźwiedzia": [
   51.125283,
   16.997306
@@ -2484,6 +2540,10 @@
  "wrocław|niemcewicza juliana ursyna": [
   51.122371,
   17.03887
+ ],
+ "wrocław|niemczańska": [
+  51.075128,
+  17.03847
  ],
  "wrocław|nikliborca": [
   51.073962,
@@ -2779,6 +2839,10 @@
   51.113737,
   17.054599
  ],
+ "wrocław|piwna|21": [
+  51.113746,
+  17.05499
+ ],
  "wrocław|piękna": [
   51.084457,
   17.05752
@@ -2894,6 +2958,10 @@
  "wrocław|poznańska": [
   51.113607,
   17.006088
+ ],
+ "wrocław|poznańska|1": [
+  51.113662,
+  17.006733
  ],
  "wrocław|poświęcka": [
   51.155012,
@@ -3161,6 +3229,10 @@
   51.117096,
   17.082483
  ],
+ "wrocław|rędzińska": [
+  51.157122,
+  16.94912
+ ],
  "wrocław|sanocka": [
   51.094152,
   17.028604
@@ -3387,6 +3459,10 @@
   51.121312,
   17.046236
  ],
+ "wrocław|stefana żeromskiego|51": [
+  51.123935,
+  17.049599
+ ],
  "wrocław|stefana żeromskiego|81": [
   51.126613,
   17.050696
@@ -3561,6 +3637,10 @@
   51.099538,
   17.020622
  ],
+ "wrocław|tapicerska": [
+  51.082474,
+  16.992183
+ ],
  "wrocław|teodora parnickiego|4": [
   51.139635,
   17.029355
@@ -3720,6 +3800,10 @@
   16.984091
  ],
  "wrocław|wałbrzyska|37": null,
+ "wrocław|wejherowska": [
+  51.125883,
+  16.985928
+ ],
  "wrocław|wesoła": [
   51.09125,
   17.035901
@@ -4152,6 +4236,7 @@
   51.060218,
   17.022242
  ],
+ "wrocław|łubinowa/parafialna": null,
  "wrocław|łukasiewicza": [
   51.107558,
   17.064251
@@ -4203,6 +4288,10 @@
  "wrocław|ślężna|118": [
   51.081497,
   17.024076
+ ],
+ "wrocław|śrutowa": [
+  51.118221,
+  17.033566
  ],
  "wrocław|św. jadwigi": [
   51.114354,

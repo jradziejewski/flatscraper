@@ -18,6 +18,10 @@
   "Powstańców Śląskich",
   null
  ],
+ "nieruchomosci:27123847": [
+  "Tadeusza Kościuszki",
+  null
+ ],
  "nieruchomosci:27124237": [
   "Jesionowa",
   null
@@ -27,18 +31,15 @@
   "Ryszarda Wagnera",
   null
  ],
- "nieruchomosci:27147477": null,
  "nieruchomosci:27158809": [
   "Witolda Lipińskiego „Szczedronia”",
   "17"
  ],
+ "nieruchomosci:27163973": null,
  "olx:1088399327": null,
  "olx:1096207066": null,
  "olx:1097765686": null,
  "olx:1103575994": null,
- "otodom:68663019": null,
- "otodom:68665738": null,
- "otodom:68666311": null,
  "otodom:68668077": [
   "Jedności Narodowej",
   null
@@ -138,5 +139,18 @@
  "otodom:68690049": [
   "Stanisława Więckowskiego",
   "31"
- ]
+ ],
+ "otodom:68690264": [
+  "Ameriga Vespucciego",
+  "20"
+ ],
+ "otodom:68691576": null,
+ "otodom:68691708": null,
+ "otodom:68691741": [
+  "Krucza",
+  null
+ ],
+ "otodom:68694042": null,
+ "otodom:68694247": null,
+ "otodom:68694992": null
 }
