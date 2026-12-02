@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048395136": [
-  "Marcina Kromera",
-  null
- ],
  "morizon:mzn2048398973": null,
  "morizon:mzn2048428826": null,
  "morizon:mzn2048457712": [
@@ -11,6 +7,15 @@
  ],
  "morizon:mzn2048462543": [
   "Junacka",
+  null
+ ],
+ "morizon:mzn2048467280": null,
+ "morizon:mzn2048467325": [
+  "Marcina Kromera",
+  null
+ ],
+ "morizon:mzn2048468389": [
+  "Łubinowa",
   null
  ],
  "nieruchomosci:27021854": null,
@@ -36,15 +41,11 @@
   "17"
  ],
  "nieruchomosci:27163973": null,
+ "nieruchomosci:27168389": null,
  "olx:1088399327": null,
  "olx:1096207066": null,
  "olx:1097765686": null,
  "olx:1103575994": null,
- "otodom:68668077": [
-  "Jedności Narodowej",
-  null
- ],
- "otodom:68668136": null,
  "otodom:68671562": null,
  "otodom:68672767": [
   "Grecka",
@@ -152,5 +153,6 @@
  ],
  "otodom:68694042": null,
  "otodom:68694247": null,
- "otodom:68694992": null
+ "otodom:68694992": null,
+ "otodom:68695715": null
 }
