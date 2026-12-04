@@ -1,5 +1,4 @@
 {
- "morizon:mzn2048398973": null,
  "morizon:mzn2048428826": null,
  "morizon:mzn2048457712": [
   "Księcia Witolda",
@@ -18,6 +17,11 @@
   "Łubinowa",
   null
  ],
+ "morizon:mzn2048475360": null,
+ "morizon:mzn2048487483": [
+  "Kamienna",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081942": [
   "Powstańców Śląskich",
@@ -25,10 +29,6 @@
  ],
  "nieruchomosci:27123847": [
   "Tadeusza Kościuszki",
-  null
- ],
- "nieruchomosci:27124237": [
-  "Jesionowa",
   null
  ],
  "nieruchomosci:27125081": null,
@@ -45,30 +45,7 @@
  "nieruchomosci:27169104": null,
  "olx:1088399327": null,
  "olx:1096207066": null,
- "olx:1097765686": null,
  "olx:1103575994": null,
- "otodom:68671562": null,
- "otodom:68672767": [
-  "Grecka",
-  null
- ],
- "otodom:68673012": [
-  "Armii Krajowej",
-  null
- ],
- "otodom:68673246": null,
- "otodom:68673550": [
-  "Zwycięska",
-  "3"
- ],
- "otodom:68674894": [
-  "Ludwika Rydygiera",
-  "44"
- ],
- "otodom:68677054": [
-  "Sokolnicza",
-  null
- ],
  "otodom:68677188": null,
  "otodom:68677243": null,
  "otodom:68679247": null,
