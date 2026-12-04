@@ -221,6 +221,10 @@
   51.090809,
   17.013391
  ],
+ "wrocław|bernarda pretficza|40a": [
+  51.092082,
+  17.004645
+ ],
  "wrocław|bernarda pretficza|53": [
   51.092726,
   17.004694
@@ -485,6 +489,10 @@
   51.113797,
   16.962501
  ],
+ "wrocław|budziszyńska|12": [
+  51.11399,
+  16.963379
+ ],
  "wrocław|budziszyńska|31": [
   51.113692,
   16.960618
@@ -532,6 +540,10 @@
  "wrocław|byczyńska": [
   51.121035,
   17.128441
+ ],
+ "wrocław|bylinowa": [
+  51.144118,
+  17.114249
  ],
  "wrocław|bystrzycka": [
   51.117699,
@@ -600,6 +612,10 @@
  "wrocław|cukrowa|13c": [
   51.062346,
   16.981907
+ ],
+ "wrocław|cybulskiego": [
+  51.108088,
+  17.072419
  ],
  "wrocław|cynamonowa": [
   51.176399,
@@ -989,6 +1005,10 @@
   51.097765,
   17.048942
  ],
+ "wrocław|generała ignacego prądzyńskiego|54": [
+  51.097172,
+  17.049169
+ ],
  "wrocław|generała jana henryka dąbrowskiego": [
   51.099933,
   17.040979
@@ -1342,6 +1362,10 @@
   51.082028,
   16.955952
  ],
+ "wrocław|ibn siny awicenny|30b": [
+  51.083842,
+  16.95608
+ ],
  "wrocław|icchaka lejba pereca": [
   51.101095,
   17.008624
@@ -1654,6 +1678,10 @@
   51.102014,
   17.017218
  ],
+ "wrocław|k. miarki": [
+  51.126467,
+  17.052561
+ ],
  "wrocław|kabaczkowa": [
   51.068142,
   16.978543
@@ -1775,6 +1803,10 @@
   51.12192,
   16.925973
  ],
+ "wrocław|kiełczowska": [
+  51.146807,
+  17.119005
+ ],
  "wrocław|kimasa": null,
  "wrocław|klasztorna": [
   51.063067,
@@ -1873,6 +1905,10 @@
  "wrocław|kosmonautów": [
   51.125556,
   16.970556
+ ],
+ "wrocław|kosmonautów 220": [
+  51.142747,
+  16.892008
  ],
  "wrocław|kosmonautów|216": [
   51.142641,
@@ -2164,9 +2200,17 @@
   51.122194,
   16.981437
  ],
+ "wrocław|kwiska|5": [
+  51.124228,
+  16.982621
+ ],
  "wrocław|kwiska|5a": [
   51.124314,
   16.982208
+ ],
+ "wrocław|kwiska|7": [
+  51.123865,
+  16.982265
  ],
  "wrocław|kwiska|7a": [
   51.124045,
@@ -2501,6 +2545,7 @@
   51.099662,
   16.998477
  ],
+ "wrocław|miedziana|38": null,
  "wrocław|miedziana|40": null,
  "wrocław|miedziana|66": [
   51.10205,
@@ -2529,6 +2574,10 @@
  "wrocław|mieszczańska|17": [
   51.11899,
   17.024793
+ ],
+ "wrocław|mieszczańska|25": [
+  51.120024,
+  17.023881
  ],
  "wrocław|mieszczańska|29": [
   51.120559,
@@ -2775,6 +2824,10 @@
   51.13512,
   17.034389
  ],
+ "wrocław|obornicka 72": [
+  51.139493,
+  17.027161
+ ],
  "wrocław|obornicka|105a": [
   51.14355,
   17.026658
@@ -2803,6 +2856,7 @@
   51.113379,
   17.031551
  ],
+ "wrocław|odrzańska / rynek": null,
  "wrocław|ofiar oświęcimskich|36": [
   51.107997,
   17.034518
@@ -3141,6 +3195,10 @@
   51.158463,
   17.039556
  ],
+ "wrocław|pretficza": [
+  51.091959,
+  17.005558
+ ],
  "wrocław|prusa": [
   51.119847,
   17.056678
@@ -3224,6 +3282,10 @@
  "wrocław|rafała wojaczka": [
   51.14674,
   17.071546
+ ],
+ "wrocław|rafała wojaczka|7": [
+  51.1466,
+  17.071143
  ],
  "wrocław|rakowiecka": [
   51.096185,
@@ -3891,6 +3953,10 @@
   51.107549,
   17.020673
  ],
+ "wrocław|tęczowa|31a": [
+  51.106393,
+  17.015453
+ ],
  "wrocław|tęczowa|66": [
   51.104306,
   17.009752
@@ -4022,6 +4088,7 @@
   51.076594,
   16.989074
  ],
+ "wrocław|wichrowa / ogródek": null,
  "wrocław|wichrowa|18": [
   51.076209,
   16.988456
@@ -4227,6 +4294,10 @@
  "wrocław|władysława sikorskiego": [
   51.114286,
   17.024099
+ ],
+ "wrocław|władysława szafera": [
+  51.054178,
+  17.025038
  ],
  "wrocław|władysława zarembowicza|33": [
   51.108905,
@@ -4486,6 +4557,10 @@
  "wrocław|ślężna": [
   51.091257,
   17.029536
+ ],
+ "wrocław|ślężna|116": [
+  51.081358,
+  17.023941
  ],
  "wrocław|ślężna|118": [
   51.081497,

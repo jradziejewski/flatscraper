@@ -22,6 +22,10 @@
   "Kamienna",
   null
  ],
+ "morizon:mzn2048507215": [
+  "Elizy Orzeszkowej",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081942": [
   "Powstańców Śląskich",
@@ -36,28 +40,20 @@
   "Ryszarda Wagnera",
   null
  ],
- "nieruchomosci:27158809": [
-  "Witolda Lipińskiego „Szczedronia”",
-  "17"
- ],
  "nieruchomosci:27163973": null,
  "nieruchomosci:27168389": null,
  "nieruchomosci:27169104": null,
- "olx:1088399327": null,
+ "nieruchomosci:27174833": [
+  "Główna",
+  null
+ ],
+ "nieruchomosci:27175369": [
+  "Elizy Orzeszkowej",
+  null
+ ],
  "olx:1096207066": null,
  "olx:1103575994": null,
- "otodom:68677188": null,
- "otodom:68677243": null,
- "otodom:68679247": null,
- "otodom:68681628": [
-  "Racławicka",
-  null
- ],
- "otodom:68681960": null,
- "otodom:68682382": [
-  "Księcia Witolda",
-  null
- ],
+ "otodom:63646793": null,
  "otodom:68682627": [
   "Księcia Witolda",
   null
@@ -143,5 +139,18 @@
   "Małopanewska",
   null
  ],
- "otodom:68699805": null
+ "otodom:68699805": null,
+ "otodom:68706083": [
+  "Elizy Orzeszkowej",
+  null
+ ],
+ "otodom:68706341": [
+  "Bystrzycka",
+  null
+ ],
+ "otodom:68706740": [
+  "Armeńska",
+  null
+ ],
+ "otodom:68706810": null
 }
