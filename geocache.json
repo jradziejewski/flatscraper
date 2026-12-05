@@ -300,6 +300,10 @@
   51.092582,
   17.044573
  ],
+ "wrocław|boczna|1": [
+  51.092367,
+  17.043682
+ ],
  "wrocław|boczna|3": [
   51.09235,
   17.043926
@@ -996,6 +1000,10 @@
  "wrocław|generała antoniego madalińskiego|57": [
   51.097257,
   17.046976
+ ],
+ "wrocław|generała antoniego madalińskiego|79": [
+  51.097614,
+  17.04701
  ],
  "wrocław|generała ignacego prądzyńskiego": [
   51.098096,
@@ -2071,6 +2079,10 @@
   51.156589,
   17.130962
  ],
+ "wrocław|kręta": [
+  51.124444,
+  17.038549
+ ],
  "wrocław|ks. czesława klimasa": [
   51.080934,
   17.065671
@@ -2310,6 +2322,10 @@
   51.134219,
   16.924989
  ],
+ "wrocław|lipowa": [
+  51.082751,
+  17.020372
+ ],
  "wrocław|lipowa|25": [
   51.082534,
   17.02063
@@ -2540,6 +2556,10 @@
  "wrocław|michała wołodyjowskiego": [
   51.156637,
   16.92335
+ ],
+ "wrocław|mieczysława orłowicza": [
+  51.078012,
+  17.049712
  ],
  "wrocław|miedziana": [
   51.099662,
@@ -2921,6 +2941,10 @@
  "wrocław|orzechowa": [
   51.078571,
   17.043582
+ ],
+ "wrocław|orłowicza": [
+  51.078012,
+  17.049712
  ],
  "wrocław|osobowicka": [
   51.134898,
@@ -3453,6 +3477,10 @@
   51.053471,
   17.060727
  ],
+ "wrocław|ryszarda wagnera|36": [
+  51.053767,
+  17.06146
+ ],
  "wrocław|różana": [
   51.095708,
   16.994423
@@ -3940,6 +3968,14 @@
  "wrocław|turniejowa": [
   51.069957,
   17.007853
+ ],
+ "wrocław|turniejowa 10 b": [
+  51.070017,
+  17.008798
+ ],
+ "wrocław|turniejowa|10": [
+  51.070147,
+  17.009014
  ],
  "wrocław|tymiankowa|13": [
   51.177579,

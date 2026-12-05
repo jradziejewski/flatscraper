@@ -54,10 +54,6 @@
  "olx:1096207066": null,
  "olx:1103575994": null,
  "otodom:63646793": null,
- "otodom:68682627": [
-  "Księcia Witolda",
-  null
- ],
  "otodom:68682923": [
   "Ołtaszyńska",
   null
@@ -152,5 +148,13 @@
   "Armeńska",
   null
  ],
- "otodom:68706810": null
+ "otodom:68706810": null,
+ "otodom:68708170": [
+  "Legnicka",
+  "52A"
+ ],
+ "otodom:68708501": [
+  "Jemiołowa",
+  null
+ ]
 }
