@@ -1,5 +1,4 @@
 {
- "morizon:mzn2048428826": null,
  "morizon:mzn2048457712": [
   "Księcia Witolda",
   null
@@ -31,10 +30,6 @@
   "Powstańców Śląskich",
   null
  ],
- "nieruchomosci:27123847": [
-  "Tadeusza Kościuszki",
-  null
- ],
  "nieruchomosci:27125081": null,
  "nieruchomosci:27144192": [
   "Ryszarda Wagnera",
@@ -52,39 +47,7 @@
   null
  ],
  "olx:1096207066": null,
- "olx:1103575994": null,
  "otodom:63646793": null,
- "otodom:68682923": [
-  "Ołtaszyńska",
-  null
- ],
- "otodom:68683177": [
-  "Armeńska",
-  null
- ],
- "otodom:68683237": null,
- "otodom:68684170": [
-  "Żywiecka",
-  null
- ],
- "otodom:68684910": [
-  "Adama Jerzego Czartoryskiego",
-  "3"
- ],
- "otodom:68685255": [
-  "Piastowska",
-  null
- ],
- "otodom:68685715": [
-  "Maślicka",
-  null
- ],
- "otodom:68685944": null,
- "otodom:68687236": null,
- "otodom:68687526": [
-  "Ignacego Chrzanowskiego",
-  null
- ],
  "otodom:68687951": [
   "Stacha Świstackiego",
   null
@@ -156,5 +119,12 @@
  "otodom:68708501": [
   "Jemiołowa",
   null
+ ],
+ "otodom:68708740": null,
+ "otodom:68709072": null,
+ "otodom:68709074": null,
+ "otodom:68709089": [
+  "Borowska",
+  "242"
  ]
 }

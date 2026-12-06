@@ -1711,6 +1711,10 @@
   17.046826
  ],
  "wrocław|kamienna|5": null,
+ "wrocław|kamiennogórska": [
+  51.134667,
+  16.897191
+ ],
  "wrocław|kamieńskiego": [
   51.15475,
   17.04362
@@ -1782,6 +1786,10 @@
  "wrocław|kazimierza funka": [
   51.156418,
   17.038227
+ ],
+ "wrocław|kazimierza jagiellończyka": [
+  51.121684,
+  17.03753
  ],
  "wrocław|kazimierza jagiellończyka|36": [
   51.121797,
@@ -3030,6 +3038,10 @@
   51.10964,
   17.09964
  ],
+ "wrocław|pasłęcka": [
+  51.153116,
+  16.933496
+ ],
  "wrocław|pawia": [
   51.066898,
   17.038774
@@ -3173,6 +3185,10 @@
  "wrocław|popowicka|142": [
   51.128871,
   16.987958
+ ],
+ "wrocław|poranna": [
+  51.07194,
+  16.992151
  ],
  "wrocław|poranna 35": [
   51.071813,
@@ -4370,6 +4386,10 @@
  "wrocław|zakładowa|24": [
   51.131567,
   17.04594
+ ],
+ "wrocław|zakładowa|28": [
+  51.132003,
+  17.045858
  ],
  "wrocław|zakładowa|7a": [
   51.129338,
