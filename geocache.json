@@ -916,6 +916,10 @@
   51.096524,
   17.013004
  ],
+ "wrocław|gajowicka|123": [
+  51.092875,
+  17.00818
+ ],
  "wrocław|gajowicka|166": [
   51.086669,
   17.005526
@@ -2398,6 +2402,10 @@
   51.16776,
   16.897612
  ],
+ "wrocław|lubomierska|24": [
+  51.16865,
+  16.894883
+ ],
  "wrocław|lubuska": [
   51.099241,
   17.017096
@@ -3050,6 +3058,10 @@
   51.10964,
   17.09964
  ],
+ "wrocław|pasteura": [
+  51.112669,
+  17.070326
+ ],
  "wrocław|pasłęcka": [
   51.153116,
   16.933496
@@ -3156,6 +3168,10 @@
  "wrocław|poleska": [
   51.145063,
   17.129572
+ ],
+ "wrocław|poleska|32": [
+  51.144715,
+  17.128531
  ],
  "wrocław|poleska|45": [
   51.143898,
@@ -3694,6 +3710,10 @@
   51.057024,
   17.053243
  ],
+ "wrocław|stanisława drabika|83": [
+  51.058904,
+  17.054784
+ ],
  "wrocław|stanisława drabika|99": [
   51.057033,
   17.05391
@@ -3847,6 +3867,10 @@
  "wrocław|suwalska|28": [
   51.15644,
   16.930846
+ ],
+ "wrocław|sycowska": [
+  51.146789,
+  17.10542
  ],
  "wrocław|syryjska": [
   51.048533,
@@ -4315,6 +4339,14 @@
  "wrocław|wrocław, stabłowice, lubomierska": null,
  "wrocław|wrocław, szczepin, szczepińska": null,
  "wrocław|wrocław, śródmieście, biskupin, canaletta": null,
+ "wrocław|wyb. ludwika pasteura": [
+  51.113311,
+  17.07072
+ ],
+ "wrocław|wybrzeże ludwika pasteura": [
+  51.113311,
+  17.07072
+ ],
  "wrocław|wybrzeże stanisława wyspiańskiego": [
   51.109839,
   17.054464

@@ -25,6 +25,10 @@
   "Elizy Orzeszkowej",
   null
  ],
+ "morizon:mzn2048520542": [
+  "Sycowska",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081942": [
   "Powstańców Śląskich",
@@ -35,7 +39,6 @@
   "Ryszarda Wagnera",
   null
  ],
- "nieruchomosci:27163973": null,
  "nieruchomosci:27168389": null,
  "nieruchomosci:27169104": null,
  "nieruchomosci:27174833": [
@@ -48,42 +51,6 @@
  ],
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68687951": [
-  "Stacha Świstackiego",
-  null
- ],
- "otodom:68688304": [
-  "Bolesława Krzywoustego",
-  null
- ],
- "otodom:68688752": [
-  "Sokolnicza",
-  null
- ],
- "otodom:68689338": [
-  "Sokolnicza",
-  null
- ],
- "otodom:68689748": null,
- "otodom:68689786": null,
- "otodom:68690005": [
-  "Obornicka",
-  null
- ],
- "otodom:68690049": [
-  "Stanisława Więckowskiego",
-  "31"
- ],
- "otodom:68690264": [
-  "Ameriga Vespucciego",
-  "20"
- ],
- "otodom:68691576": null,
- "otodom:68691708": null,
- "otodom:68691741": [
-  "Krucza",
-  null
- ],
  "otodom:68694042": null,
  "otodom:68694247": null,
  "otodom:68694992": null,
@@ -93,7 +60,6 @@
   "Ignacego Chrzanowskiego",
   null
  ],
- "otodom:68698319": null,
  "otodom:68698632": [
   "Małopanewska",
   null
@@ -130,5 +96,7 @@
  "otodom:68709500": [
   "Generała Józefa Hallera",
   null
- ]
+ ],
+ "otodom:68710391": null,
+ "otodom:68710699": null
 }
