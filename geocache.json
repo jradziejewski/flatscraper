@@ -156,6 +156,10 @@
   51.087117,
   16.952839
  ],
+ "wrocław|babiego lata": [
+  51.069142,
+  16.994527
+ ],
  "wrocław|bacciarellego": [
   51.102,
   17.116394
@@ -323,6 +327,10 @@
  "wrocław|bolesława chrobrego": [
   51.121655,
   17.034942
+ ],
+ "wrocław|bolesława drobnera": [
+  51.11813,
+  17.038643
  ],
  "wrocław|bolesława krzywoustego": [
   51.142893,
@@ -701,6 +709,14 @@
  "wrocław|dmowskiego": [
   51.117187,
   17.025776
+ ],
+ "wrocław|dobra": [
+  51.112502,
+  17.015611
+ ],
+ "wrocław|dobra|12": [
+  51.111771,
+  17.015504
  ],
  "wrocław|dokerska": [
   51.138065,
@@ -1835,6 +1851,10 @@
   51.12192,
   16.925973
  ],
+ "wrocław|kiełbaśnicza": [
+  51.111827,
+  17.029894
+ ],
  "wrocław|kiełczowska": [
   51.146807,
   17.119005
@@ -2025,6 +2045,10 @@
  "wrocław|krakowska|98": [
   51.091188,
   17.066276
+ ],
+ "wrocław|krakowska|98k": [
+  51.092014,
+  17.066571
  ],
  "wrocław|krasińskiego": [
   51.105863,
@@ -2333,6 +2357,10 @@
  "wrocław|lelewela": [
   51.103307,
   17.023071
+ ],
+ "wrocław|leopolda staffa": [
+  51.139451,
+  17.058961
  ],
  "wrocław|leopolda tyrmanda": [
   51.101942,
@@ -2905,6 +2933,7 @@
   17.031551
  ],
  "wrocław|odrzańska / rynek": null,
+ "wrocław|odrzańska|2": null,
  "wrocław|ofiar oświęcimskich|36": [
   51.107997,
   17.034518
@@ -3658,6 +3687,10 @@
   17.071559
  ],
  "wrocław|sołtysowicka 30|60": null,
+ "wrocław|spadochroniarzy": [
+  51.088392,
+  17.012132
+ ],
  "wrocław|spiżowa": [
   51.101703,
   17.001362
@@ -3677,6 +3710,10 @@
  "wrocław|stacha świstackiego": [
   51.097793,
   17.050494
+ ],
+ "wrocław|staffa": [
+  51.139451,
+  17.058961
  ],
  "wrocław|stalowa": [
   51.09977,
@@ -3787,6 +3824,10 @@
   51.123935,
   17.049599
  ],
+ "wrocław|stefana żeromskiego|60": [
+  51.124727,
+  17.049534
+ ],
  "wrocław|stefana żeromskiego|81": [
   51.126613,
   17.050696
@@ -3868,6 +3909,11 @@
   51.15644,
   16.930846
  ],
+ "wrocław|swojczycka": [
+  51.113988,
+  17.117199
+ ],
+ "wrocław|swojczycka, 2 pok + loggia, przy parku czarna woda": null,
  "wrocław|sycowska": [
   51.146789,
   17.10542
@@ -4110,6 +4156,10 @@
   51.119812,
   17.059054
  ],
+ "wrocław|waleriana łukasińskiego": [
+  51.101477,
+  17.05025
+ ],
  "wrocław|walońska": [
   51.105612,
   17.05071
@@ -4221,6 +4271,10 @@
  "wrocław|wielka|12": [
   51.092625,
   17.023956
+ ],
+ "wrocław|wielka|59": [
+  51.091831,
+  17.024354
  ],
  "wrocław|wietrzna": [
   51.07245,
@@ -4646,6 +4700,7 @@
   51.084578,
   17.036847
  ],
+ "wrocław|śliczna / po remoncie": null,
  "wrocław|śliczna|16": [
   51.084744,
   17.037306
@@ -4653,6 +4708,10 @@
  "wrocław|śliczna|36": [
   51.084923,
   17.039755
+ ],
+ "wrocław|śliczna|7": [
+  51.084113,
+  17.036917
  ],
  "wrocław|śliwowa": [
   51.155788,

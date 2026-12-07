@@ -49,6 +49,10 @@
   "Elizy Orzeszkowej",
   null
  ],
+ "nieruchomosci:27178501": [
+  "Tęczowa",
+  null
+ ],
  "olx:1096207066": null,
  "otodom:63646793": null,
  "otodom:68694042": null,
@@ -98,5 +102,18 @@
   null
  ],
  "otodom:68710391": null,
- "otodom:68710699": null
+ "otodom:68710699": null,
+ "otodom:68711208": [
+  "Gajowicka",
+  null
+ ],
+ "otodom:68711673": [
+  "Chociebuska",
+  null
+ ],
+ "otodom:68711770": [
+  "Legnicka",
+  null
+ ],
+ "otodom:68714502": null
 }
