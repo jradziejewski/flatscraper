@@ -71,6 +71,10 @@
   51.111916,
   17.04268
  ],
+ "wrocław|angielska": [
+  51.110458,
+  16.965557
+ ],
  "wrocław|antonia vivaldiego": [
   51.05222,
   17.06292
@@ -280,6 +284,10 @@
   16.996474
  ],
  "wrocław|białowieska|84": null,
+ "wrocław|białowieska|95": [
+  51.129678,
+  16.989401
+ ],
  "wrocław|bierutowska": [
   51.148434,
   17.117723
@@ -839,6 +847,10 @@
   51.118692,
   17.016302
  ],
+ "wrocław|długa|16b": [
+  51.117129,
+  17.01645
+ ],
  "wrocław|długa|16c": [
   51.116782,
   17.016317
@@ -1024,6 +1036,10 @@
  "wrocław|generała antoniego madalińskiego|109": [
   51.096714,
   17.048204
+ ],
+ "wrocław|generała antoniego madalińskiego|15": [
+  51.098645,
+  17.04499
  ],
  "wrocław|generała antoniego madalińskiego|57": [
   51.097257,
@@ -1681,6 +1697,10 @@
  "wrocław|juliana ursyna niemcewicza": [
   51.120148,
   17.039063
+ ],
+ "wrocław|juliana ursyna niemcewicza|14": [
+  51.120937,
+  17.038829
  ],
  "wrocław|junacka": [
   51.157793,
@@ -2426,6 +2446,10 @@
   51.114946,
   17.004522
  ],
+ "wrocław|lubińska|53": [
+  51.118881,
+  17.006262
+ ],
  "wrocław|lubomierska": [
   51.16776,
   16.897612
@@ -2453,6 +2477,10 @@
  "wrocław|ludwika rydygiera|44": [
   51.120604,
   17.032093
+ ],
+ "wrocław|lwowska": [
+  51.099009,
+  17.012834
  ],
  "wrocław|maczka": [
   51.05643,
@@ -3047,6 +3075,10 @@
   51.092354,
   17.029537
  ],
+ "wrocław|paczkowska": [
+  51.089988,
+  17.046965
+ ],
  "wrocław|pakosławska": [
   51.153086,
   17.034213
@@ -3275,6 +3307,10 @@
   51.093177,
   17.020552
  ],
+ "wrocław|powstańców śląskich|103": [
+  51.092978,
+  17.018405
+ ],
  "wrocław|powstańców śląskich|19": null,
  "wrocław|poznańska": [
   51.113607,
@@ -3291,6 +3327,10 @@
  "wrocław|poświęcka|22": [
   51.158463,
   17.039556
+ ],
+ "wrocław|pracy": [
+  51.067301,
+  16.984028
  ],
  "wrocław|pretficza": [
   51.091959,
@@ -3590,6 +3630,14 @@
   51.059822,
   17.079003
  ],
+ "wrocław|sempołowskiej": [
+  51.104638,
+  17.101017
+ ],
+ "wrocław|sempołowskiej stefanii": [
+  51.104638,
+  17.101017
+ ],
  "wrocław|siemianowicka": [
   51.072066,
   17.093149
@@ -3617,6 +3665,10 @@
  "wrocław|skarbowców|108": [
   51.068582,
   16.991504
+ ],
+ "wrocław|skarbowców|82": [
+  51.071286,
+  16.994566
  ],
  "wrocław|skoczylasa": [
   51.144947,
@@ -3758,6 +3810,10 @@
  "wrocław|stanisława dubois": [
   51.117394,
   17.032202
+ ],
+ "wrocław|stanisława dubois|3": [
+  51.11722,
+  17.033403
  ],
  "wrocław|stanisława hartmana": [
   51.160556,
@@ -3909,6 +3965,10 @@
   51.15644,
   16.930846
  ],
+ "wrocław|suwalska|6a": [
+  51.151066,
+  16.928931
+ ],
  "wrocław|swojczycka": [
   51.113988,
   17.117199
@@ -3986,6 +4046,10 @@
  "wrocław|tadeusza kościuszki|109": [
   51.100117,
   17.043588
+ ],
+ "wrocław|tadeusza kościuszki|113": [
+  51.099965,
+  17.044245
  ],
  "wrocław|tadeusza kościuszki|118": [
   51.100274,
@@ -4472,6 +4536,10 @@
  "wrocław|z.krasińskiego": [
   51.106497,
   17.043567
+ ],
+ "wrocław|zabrodzka": [
+  51.062421,
+  16.972874
  ],
  "wrocław|zachodnia": [
   51.117152,

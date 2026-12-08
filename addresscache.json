@@ -29,6 +29,10 @@
   "Sycowska",
   null
  ],
+ "morizon:mzn2048528959": [
+  "Tadeusza Kościuszki",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081942": [
   "Powstańców Śląskich",
@@ -39,8 +43,6 @@
   "Ryszarda Wagnera",
   null
  ],
- "nieruchomosci:27168389": null,
- "nieruchomosci:27169104": null,
  "nieruchomosci:27174833": [
   "Główna",
   null
@@ -53,12 +55,12 @@
   "Tęczowa",
   null
  ],
+ "nieruchomosci:27181589": [
+  "Tadeusza Kościuszki",
+  null
+ ],
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68694042": null,
- "otodom:68694247": null,
- "otodom:68694992": null,
- "otodom:68695715": null,
  "otodom:68697221": null,
  "otodom:68697465": [
   "Ignacego Chrzanowskiego",
@@ -115,5 +117,22 @@
   "Legnicka",
   null
  ],
- "otodom:68714502": null
+ "otodom:68714502": null,
+ "otodom:68715930": [
+  "Angielska",
+  null
+ ],
+ "otodom:68716123": [
+  "Grecka",
+  null
+ ],
+ "otodom:68716257": null,
+ "otodom:68718007": [
+  "Łaciarska",
+  "4B"
+ ],
+ "otodom:68718199": [
+  "Inżynierska",
+  null
+ ]
 }
