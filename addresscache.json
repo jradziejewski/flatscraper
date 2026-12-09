@@ -59,17 +59,10 @@
   "Tadeusza Kościuszki",
   null
  ],
+ "nieruchomosci:27184114": null,
+ "nieruchomosci:27185220": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68697221": null,
- "otodom:68697465": [
-  "Ignacego Chrzanowskiego",
-  null
- ],
- "otodom:68698632": [
-  "Małopanewska",
-  null
- ],
  "otodom:68699805": null,
  "otodom:68706083": [
   "Elizy Orzeszkowej",
@@ -133,6 +126,19 @@
  ],
  "otodom:68718199": [
   "Inżynierska",
+  null
+ ],
+ "otodom:68720814": [
+  "Buforowa",
+  null
+ ],
+ "otodom:68722206": [
+  "Młynarska",
+  "2A"
+ ],
+ "otodom:68722403": null,
+ "otodom:68723036": [
+  "Pomorska",
   null
  ]
 }

@@ -120,6 +120,10 @@
   51.154868,
   16.90104
  ],
+ "wrocław|architektów": [
+  51.138301,
+  16.929375
+ ],
  "wrocław|arctowskiego": [
   51.089212,
   16.986286
@@ -807,6 +811,10 @@
   51.13015,
   17.10332
  ],
+ "wrocław|działdowska|29": [
+  51.129402,
+  17.102036
+ ],
  "wrocław|działkowa": [
   51.076846,
   17.047142
@@ -1016,6 +1024,10 @@
  "wrocław|gen. romualda traugutta|74": [
   51.103119,
   17.05112
+ ],
+ "wrocław|gen. sikorskiego": [
+  51.113418,
+  17.022377
  ],
  "wrocław|gen. stanisława maczka": [
   51.05643,
@@ -1272,6 +1284,10 @@
  "wrocław|górnicza": [
   51.133555,
   16.956578
+ ],
+ "wrocław|górnicza|57": [
+  51.137332,
+  16.958236
  ],
  "wrocław|głogowska": [
   51.115156,
@@ -1614,6 +1630,10 @@
   51.128624,
   17.051475
  ],
+ "wrocław|jedności narodowej|208": [
+  51.128607,
+  17.052112
+ ],
  "wrocław|jedności narodowej|248": [
   51.129093,
   17.055407
@@ -1827,6 +1847,10 @@
   51.120713,
   17.028592
  ],
+ "wrocław|kaszubska|9": [
+  51.120883,
+  17.029755
+ ],
  "wrocław|kawalerzystów": [
   51.061438,
   17.004728
@@ -1970,6 +1994,10 @@
   51.057848,
   17.056482
  ],
+ "wrocław|koreańska": [
+  51.055368,
+  17.085362
+ ],
  "wrocław|kornela ujejskiego": [
   51.139724,
   17.045154
@@ -1986,6 +2014,7 @@
   51.142641,
   16.891575
  ],
+ "wrocław|kosmonautów|222b": null,
  "wrocław|kosynierów gdyńskich": [
   51.111298,
   17.10411
@@ -2268,6 +2297,10 @@
   51.11195,
   17.034133
  ],
+ "wrocław|kuźnicza|33": [
+  51.113362,
+  17.034884
+ ],
  "wrocław|kuźniki": [
   51.124791,
   16.948239
@@ -2410,6 +2443,10 @@
   51.141846,
   17.12538
  ],
+ "wrocław|litewska|20": [
+  51.14276,
+  17.129943
+ ],
  "wrocław|litewska|8": [
   51.142734,
   17.124978
@@ -2473,6 +2510,10 @@
  "wrocław|ludwika rydygiera|34": [
   51.119911,
   17.032189
+ ],
+ "wrocław|ludwika rydygiera|36": [
+  51.119977,
+  17.032159
  ],
  "wrocław|ludwika rydygiera|44": [
   51.120604,
@@ -2756,6 +2797,10 @@
   51.100521,
   16.998829
  ],
+ "wrocław|motylkowa": [
+  51.062226,
+  17.024572
+ ],
  "wrocław|murowana": [
   51.118807,
   17.126835
@@ -2956,6 +3001,10 @@
   51.05244,
   17.010965
  ],
+ "wrocław|obrońców poczty gdańskiej|11": [
+  51.056749,
+  17.012506
+ ],
  "wrocław|odrzańska": [
   51.113379,
   17.031551
@@ -3026,6 +3075,10 @@
  "wrocław|orzechowa": [
   51.078571,
   17.043582
+ ],
+ "wrocław|orzeszkowej": [
+  51.123508,
+  17.053305
  ],
  "wrocław|orłowicza": [
   51.078012,
@@ -3546,6 +3599,14 @@
   51.073403,
   17.035807
  ],
+ "wrocław|rybacka": [
+  51.113367,
+  17.01812
+ ],
+ "wrocław|rybacka|28": [
+  51.116679,
+  17.017495
+ ],
  "wrocław|rybnicka": [
   51.080145,
   17.087912
@@ -3637,6 +3698,10 @@
  "wrocław|sempołowskiej stefanii": [
   51.104638,
   17.101017
+ ],
+ "wrocław|sernicka|22": [
+  51.089123,
+  17.049375
  ],
  "wrocław|siemianowicka": [
   51.072066,
@@ -3763,6 +3828,10 @@
   51.097793,
   17.050494
  ],
+ "wrocław|stacha świstackiego|18": [
+  51.097621,
+  17.050617
+ ],
  "wrocław|staffa": [
   51.139451,
   17.058961
@@ -3802,6 +3871,10 @@
  "wrocław|stanisława drabika|83": [
   51.058904,
   17.054784
+ ],
+ "wrocław|stanisława drabika|89": [
+  51.058329,
+  17.053178
  ],
  "wrocław|stanisława drabika|99": [
   51.057033,
@@ -3948,6 +4021,10 @@
  "wrocław|studzienna|15": [
   51.095487,
   17.028972
+ ],
+ "wrocław|stwosza": [
+  51.109824,
+  17.03651
  ],
  "wrocław|stysia": [
   51.100218,
@@ -4388,6 +4465,10 @@
   51.109824,
   17.03651
  ],
+ "wrocław|wita stwosza|18": [
+  51.109444,
+  17.037193
+ ],
  "wrocław|witolda": [
   51.106629,
   16.964989
@@ -4469,6 +4550,10 @@
   51.109839,
   17.054464
  ],
+ "wrocław|wybrzeże stanisława wyspiańskiego|11": [
+  51.108159,
+  17.054964
+ ],
  "wrocław|wykładowa": [
   51.100846,
   17.153528
@@ -4484,6 +4569,10 @@
  "wrocław|wyspiańskiego": [
   51.109839,
   17.054464
+ ],
+ "wrocław|wyspiańskiego stanisława": [
+  51.108946,
+  17.058993
  ],
  "wrocław|wyszyńskiego": [
   51.122291,
@@ -4600,6 +4689,10 @@
  "wrocław|zatorska|184": [
   51.15941,
   17.143657
+ ],
+ "wrocław|zatorska|65b": [
+  51.158363,
+  17.141081
  ],
  "wrocław|zawidowska|13": [
   51.153534,
