@@ -19,6 +19,10 @@
   51.15497,
   17.047971
  ],
+ "wrocław|adama jerzego czartoryskiego|8": [
+  51.152902,
+  17.045753
+ ],
  "wrocław|adama kopycińskiego": [
   51.057671,
   17.054725
@@ -1085,6 +1089,10 @@
   51.099292,
   17.042382
  ],
+ "wrocław|generała józefa bema": [
+  51.118807,
+  17.04211
+ ],
  "wrocław|generała józefa bema|4": null,
  "wrocław|generała józefa bema|5b": [
   51.117717,
@@ -1143,6 +1151,10 @@
  "wrocław|generała władysława sikorskiego|3r": [
   51.113959,
   17.022609
+ ],
+ "wrocław|generała władysława sikorskiego|7k": [
+  51.114547,
+  17.020815
  ],
  "wrocław|gersona": [
   51.103154,
@@ -1413,6 +1425,10 @@
  "wrocław|hugona kowarzyka": [
   51.158238,
   17.042536
+ ],
+ "wrocław|hugona kołłątaja": [
+  51.10363,
+  17.037339
  ],
  "wrocław|husarska": [
   51.060735,
@@ -2252,6 +2268,10 @@
   51.075606,
   17.000815
  ],
+ "wrocław|księgarska|6": [
+  51.175612,
+  17.020395
+ ],
  "wrocław|księska|2": [
   51.077014,
   17.089152
@@ -2753,6 +2773,10 @@
   51.115285,
   17.057719
  ],
+ "wrocław|mikołaja reja|55": [
+  51.118894,
+  17.059847
+ ],
  "wrocław|miodowa": [
   51.136566,
   16.849847
@@ -2856,6 +2880,14 @@
  "wrocław|na ostatnim groszu": [
   51.121961,
   16.974414
+ ],
+ "wrocław|na ostatnim groszu 76": [
+  51.121742,
+  16.975872
+ ],
+ "wrocław|na ostatnim groszu|76": [
+  51.121742,
+  16.975872
  ],
  "wrocław|na polance": [
   51.132901,
@@ -3136,6 +3168,10 @@
   51.153086,
   17.034213
  ],
+ "wrocław|pakosławska|8": [
+  51.152534,
+  17.032877
+ ],
  "wrocław|palisadowa": [
   51.144901,
   16.990024
@@ -3253,6 +3289,10 @@
  "wrocław|pochyła": [
   51.103231,
   17.010844
+ ],
+ "wrocław|pochyła|21": [
+  51.103134,
+  17.008789
  ],
  "wrocław|pocztowa": [
   51.086776,
@@ -3647,6 +3687,10 @@
   51.081585,
   16.992458
  ],
+ "wrocław|rynek": [
+  51.110043,
+  17.031843
+ ],
  "wrocław|ryszarda wagnera": [
   51.053471,
   17.060727
@@ -3844,6 +3888,11 @@
   51.100993,
   17.000612
  ],
+ "wrocław|stanisława chudoby 16": [
+  51.096413,
+  17.054211
+ ],
+ "wrocław|stanisława chudoby 16|16": null,
  "wrocław|stanisława drabika": [
   51.059721,
   17.052338
@@ -3912,6 +3961,10 @@
  "wrocław|stanisława worcella|2": [
   51.104748,
   17.043052
+ ],
+ "wrocław|staszica": [
+  51.123959,
+  17.031274
  ],
  "wrocław|stawowa|1": [
   51.102089,
@@ -4059,6 +4112,10 @@
   51.048533,
   17.086213
  ],
+ "wrocław|szarych szeregów": [
+  51.061129,
+  17.035135
+ ],
  "wrocław|szczęśliwa": [
   51.09861,
   17.008922
@@ -4075,6 +4132,7 @@
   51.088212,
   17.014885
  ],
+ "wrocław|sztabowa|31": null,
  "wrocław|szwedzka": [
   51.108907,
   16.962351
@@ -4509,6 +4567,10 @@
   51.116273,
   17.032943
  ],
+ "wrocław|wojciecha gersona": [
+  51.103154,
+  17.112683
+ ],
  "wrocław|wolbromska": [
   51.087317,
   17.007685
@@ -4558,6 +4620,10 @@
   51.100846,
   17.153528
  ],
+ "wrocław|wysoka": [
+  51.102325,
+  17.009429
+ ],
  "wrocław|wyspa kępa mieszczańska": [
   51.118271,
   17.021922
@@ -4581,6 +4647,10 @@
  "wrocław|wyścigowa": [
   51.063216,
   17.001444
+ ],
+ "wrocław|władysława chachaja": [
+  51.082005,
+  16.958021
  ],
  "wrocław|władysława chachaja|13": [
   51.082519,
@@ -4693,6 +4763,10 @@
  "wrocław|zatorska|65b": [
   51.158363,
   17.141081
+ ],
+ "wrocław|zaułek rogoziński": [
+  51.141555,
+  17.031083
  ],
  "wrocław|zawidowska|13": [
   51.153534,
@@ -4823,6 +4897,10 @@
  "wrocław|ładna": [
   51.114392,
   17.055366
+ ],
+ "wrocław|łowiecka": [
+  51.125366,
+  17.027968
  ],
  "wrocław|łowiecka|21": [
   51.125073,

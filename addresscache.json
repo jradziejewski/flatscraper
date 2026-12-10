@@ -33,11 +33,11 @@
   "Tadeusza Kościuszki",
   null
  ],
- "nieruchomosci:27021854": null,
- "nieruchomosci:27081942": [
-  "Powstańców Śląskich",
+ "morizon:mzn2048538646": [
+  "Generała Józefa Bema",
   null
  ],
+ "nieruchomosci:27021854": null,
  "nieruchomosci:27125081": null,
  "nieruchomosci:27144192": [
   "Ryszarda Wagnera",
@@ -140,5 +140,17 @@
  "otodom:68723036": [
   "Pomorska",
   null
- ]
+ ],
+ "otodom:68725861": null,
+ "otodom:68725962": [
+  "Solny",
+  "16"
+ ],
+ "otodom:68726352": [
+  "Skarbowców",
+  null
+ ],
+ "otodom:68726663": null,
+ "otodom:68726673": null,
+ "otodom:68726681": null
 }
