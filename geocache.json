@@ -300,6 +300,10 @@
   51.148434,
   17.117723
  ],
+ "wrocław|biskupa tomasza pierwszego": [
+  51.123773,
+  17.029475
+ ],
  "wrocław|biskupia": [
   51.108574,
   17.036501
@@ -1099,6 +1103,10 @@
   17.043065
  ],
  "wrocław|generała józefa hallera": null,
+ "wrocław|generała józefa hallera 182": [
+  51.092823,
+  16.981087
+ ],
  "wrocław|generała józefa hallera|194": [
   51.092886,
   16.97888
@@ -2083,6 +2091,10 @@
   51.083428,
   17.074893
  ],
+ "wrocław|krakowska|108": [
+  51.090733,
+  17.069409
+ ],
  "wrocław|krakowska|108a": [
   51.090699,
   17.070141
@@ -2650,6 +2662,7 @@
   51.099823,
   17.037786
  ],
+ "wrocław|marszałka józefa piłsudskiego|49": null,
  "wrocław|marysieńki": [
   51.156589,
   17.130962
@@ -3055,6 +3068,10 @@
   51.153979,
   16.905788
  ],
+ "wrocław|olbrachtowska|16": [
+  51.153689,
+  16.904422
+ ],
  "wrocław|oleska": [
   51.159729,
   17.135196
@@ -3428,6 +3445,10 @@
  "wrocław|pretficza": [
   51.091959,
   17.005558
+ ],
+ "wrocław|promień": [
+  51.103859,
+  17.101856
  ],
  "wrocław|prusa": [
   51.119847,
@@ -3855,6 +3876,10 @@
  "wrocław|spiżowa": [
   51.101703,
   17.001362
+ ],
+ "wrocław|spiżowa|2": [
+  51.100283,
+  17.001745
  ],
  "wrocław|spiżowa|5": [
   51.100649,
@@ -4531,6 +4556,10 @@
   51.106629,
   16.964989
  ],
+ "wrocław|witolda lipińskiego \"szczedronia\"": [
+  51.133949,
+  16.927026
+ ],
  "wrocław|witolda lipińskiego szczedronia 39": [
   51.1342,
   16.924105
@@ -4919,6 +4948,11 @@
   51.101477,
   17.05025
  ],
+ "wrocław|łódzka": [
+  51.090281,
+  17.037416
+ ],
+ "wrocław|łódzka/taras/media miejskie/winda/rozkład": null,
  "wrocław|łódzka|27": [
   51.090421,
   17.037283

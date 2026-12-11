@@ -1,12 +1,4 @@
 {
- "morizon:mzn2048457712": [
-  "Księcia Witolda",
-  null
- ],
- "morizon:mzn2048462543": [
-  "Junacka",
-  null
- ],
  "morizon:mzn2048467280": null,
  "morizon:mzn2048467325": [
   "Marcina Kromera",
@@ -37,18 +29,14 @@
   "Generała Józefa Bema",
   null
  ],
+ "morizon:mzn2048542940": [
+  "Łódzka",
+  null
+ ],
  "nieruchomosci:27021854": null,
  "nieruchomosci:27125081": null,
  "nieruchomosci:27144192": [
   "Ryszarda Wagnera",
-  null
- ],
- "nieruchomosci:27174833": [
-  "Główna",
-  null
- ],
- "nieruchomosci:27175369": [
-  "Elizy Orzeszkowej",
   null
  ],
  "nieruchomosci:27178501": [
@@ -61,22 +49,12 @@
  ],
  "nieruchomosci:27184114": null,
  "nieruchomosci:27185220": null,
+ "nieruchomosci:27188792": [
+  "Łaciarska",
+  "4B"
+ ],
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68699805": null,
- "otodom:68706083": [
-  "Elizy Orzeszkowej",
-  null
- ],
- "otodom:68706341": [
-  "Bystrzycka",
-  null
- ],
- "otodom:68706740": [
-  "Armeńska",
-  null
- ],
- "otodom:68706810": null,
  "otodom:68708170": [
   "Legnicka",
   "52A"
@@ -152,5 +130,22 @@
  ],
  "otodom:68726663": null,
  "otodom:68726673": null,
- "otodom:68726681": null
+ "otodom:68726681": null,
+ "otodom:68727053": null,
+ "otodom:68727079": null,
+ "otodom:68727149": [
+  "Biskupa Tomasza Pierwszego",
+  null
+ ],
+ "otodom:68727908": null,
+ "otodom:68728111": [
+  "Gorlicka",
+  null
+ ],
+ "otodom:68729088": [
+  "Jedności Narodowej",
+  "208"
+ ],
+ "otodom:68729336": null,
+ "otodom:68729450": null
 }
