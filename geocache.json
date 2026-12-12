@@ -291,6 +291,10 @@
   51.130464,
   16.996474
  ],
+ "wrocław|białowieska|82": [
+  51.126103,
+  16.992892
+ ],
  "wrocław|białowieska|84": null,
  "wrocław|białowieska|95": [
   51.129678,
@@ -1212,6 +1216,10 @@
   51.102299,
   17.010426
  ],
+ "wrocław|grabiszyńska|9": [
+  51.104662,
+  17.021187
+ ],
  "wrocław|grabiszyńska|91": [
   51.101536,
   17.008239
@@ -1301,6 +1309,10 @@
   51.159729,
   16.899869
  ],
+ "wrocław|górnickiego": [
+  51.116258,
+  17.054924
+ ],
  "wrocław|górnicza": [
   51.133555,
   16.956578
@@ -1356,6 +1368,10 @@
  "wrocław|henryka pobożnego": [
   51.120704,
   17.038491
+ ],
+ "wrocław|henryka pobożnego|13": [
+  51.12089,
+  17.038548
  ],
  "wrocław|henryka pobożnego|16": [
   51.120596,
@@ -3385,6 +3401,10 @@
   51.128871,
   16.987958
  ],
+ "wrocław|poprzeczna": [
+  51.145779,
+  17.072975
+ ],
  "wrocław|poranna": [
   51.07194,
   16.992151
@@ -4629,6 +4649,10 @@
  "wrocław|wrocław, stabłowice, lubomierska": null,
  "wrocław|wrocław, szczepin, szczepińska": null,
  "wrocław|wrocław, śródmieście, biskupin, canaletta": null,
+ "wrocław|wyb. józefa conrada-korzeniowskiego": [
+  51.129851,
+  17.030329
+ ],
  "wrocław|wyb. ludwika pasteura": [
   51.113311,
   17.07072

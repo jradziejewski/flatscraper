@@ -1,9 +1,4 @@
 {
- "morizon:mzn2048467280": null,
- "morizon:mzn2048467325": [
-  "Marcina Kromera",
-  null
- ],
  "morizon:mzn2048468389": [
   "Łubinowa",
   null
@@ -33,16 +28,7 @@
   "Łódzka",
   null
  ],
- "nieruchomosci:27021854": null,
  "nieruchomosci:27125081": null,
- "nieruchomosci:27144192": [
-  "Ryszarda Wagnera",
-  null
- ],
- "nieruchomosci:27178501": [
-  "Tęczowa",
-  null
- ],
  "nieruchomosci:27181589": [
   "Tadeusza Kościuszki",
   null
@@ -55,26 +41,6 @@
  ],
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68708170": [
-  "Legnicka",
-  "52A"
- ],
- "otodom:68708501": [
-  "Jemiołowa",
-  null
- ],
- "otodom:68708740": null,
- "otodom:68709072": null,
- "otodom:68709074": null,
- "otodom:68709089": [
-  "Borowska",
-  "242"
- ],
- "otodom:68709500": [
-  "Generała Józefa Hallera",
-  null
- ],
- "otodom:68710391": null,
  "otodom:68710699": null,
  "otodom:68711208": [
   "Gajowicka",
@@ -147,5 +113,9 @@
   "208"
  ],
  "otodom:68729336": null,
- "otodom:68729450": null
+ "otodom:68729450": null,
+ "otodom:68730314": [
+  "Jodłowicka",
+  null
+ ]
 }
