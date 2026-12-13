@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048468389": [
-  "Łubinowa",
-  null
- ],
  "morizon:mzn2048475360": null,
  "morizon:mzn2048487483": [
   "Kamienna",
@@ -29,6 +25,10 @@
   null
  ],
  "nieruchomosci:27125081": null,
+ "nieruchomosci:27125946": [
+  "Powstańców Śląskich",
+  null
+ ],
  "nieruchomosci:27181589": [
   "Tadeusza Kościuszki",
   null
@@ -41,19 +41,6 @@
  ],
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68710699": null,
- "otodom:68711208": [
-  "Gajowicka",
-  null
- ],
- "otodom:68711673": [
-  "Chociebuska",
-  null
- ],
- "otodom:68711770": [
-  "Legnicka",
-  null
- ],
  "otodom:68714502": null,
  "otodom:68715930": [
   "Angielska",
