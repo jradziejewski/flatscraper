@@ -24,6 +24,7 @@
   "Łódzka",
   null
  ],
+ "morizon:mzn2048551511": null,
  "nieruchomosci:27125081": null,
  "nieruchomosci:27125946": [
   "Powstańców Śląskich",
@@ -38,6 +39,14 @@
  "nieruchomosci:27188792": [
   "Łaciarska",
   "4B"
+ ],
+ "nieruchomosci:27193105": [
+  "Szybka",
+  null
+ ],
+ "nieruchomosci:27194685": [
+  "Jesionowa",
+  null
  ],
  "olx:1096207066": null,
  "otodom:63646793": null,
@@ -103,6 +112,27 @@
  "otodom:68729450": null,
  "otodom:68730314": [
   "Jodłowicka",
+  null
+ ],
+ "otodom:68732867": [
+  "Arbuzowa",
+  null
+ ],
+ "otodom:68732957": null,
+ "otodom:68732959": null,
+ "otodom:68732969": null,
+ "otodom:68734088": [
+  "Głogowska",
+  null
+ ],
+ "otodom:68734367": null,
+ "otodom:68734536": [
+  "Grecka",
+  null
+ ],
+ "otodom:68734837": null,
+ "otodom:68736007": [
+  "Jesionowa",
   null
  ]
 }
