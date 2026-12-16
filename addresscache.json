@@ -30,10 +30,7 @@
   "Powstańców Śląskich",
   null
  ],
- "nieruchomosci:27181589": [
-  "Tadeusza Kościuszki",
-  null
- ],
+ "nieruchomosci:27169104": null,
  "nieruchomosci:27184114": null,
  "nieruchomosci:27185220": null,
  "nieruchomosci:27188792": [
@@ -48,26 +45,10 @@
   "Jesionowa",
   null
  ],
+ "nieruchomosci:27196372": null,
+ "nieruchomosci:27197935": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68714502": null,
- "otodom:68715930": [
-  "Angielska",
-  null
- ],
- "otodom:68716123": [
-  "Grecka",
-  null
- ],
- "otodom:68716257": null,
- "otodom:68718007": [
-  "Łaciarska",
-  "4B"
- ],
- "otodom:68718199": [
-  "Inżynierska",
-  null
- ],
  "otodom:68720814": [
   "Buforowa",
   null
@@ -134,5 +115,15 @@
  "otodom:68736007": [
   "Jesionowa",
   null
+ ],
+ "otodom:68737266": null,
+ "otodom:68738191": [
+  "Ignacego Chrzanowskiego",
+  null
+ ],
+ "otodom:68738285": null,
+ "otodom:68739064": [
+  "Legnicka",
+  "38"
  ]
 }
