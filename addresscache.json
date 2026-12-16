@@ -31,8 +31,6 @@
   null
  ],
  "nieruchomosci:27169104": null,
- "nieruchomosci:27184114": null,
- "nieruchomosci:27185220": null,
  "nieruchomosci:27188792": [
   "Łaciarska",
   "4B"
@@ -47,12 +45,11 @@
  ],
  "nieruchomosci:27196372": null,
  "nieruchomosci:27197935": null,
- "olx:1096207066": null,
- "otodom:63646793": null,
- "otodom:68720814": [
-  "Buforowa",
+ "nieruchomosci:27198416": [
+  "Rodzinna",
   null
  ],
+ "olx:1096207066": null,
  "otodom:68722206": [
   "Młynarska",
   "2A"
@@ -125,5 +122,9 @@
  "otodom:68739064": [
   "Legnicka",
   "38"
+ ],
+ "otodom:68741096": [
+  "Rodzinna",
+  null
  ]
 }

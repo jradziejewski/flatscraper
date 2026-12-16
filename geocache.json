@@ -1486,6 +1486,10 @@
   51.091215,
   17.046046
  ],
+ "wrocław|hubska|72": [
+  51.090547,
+  17.044973
+ ],
  "wrocław|hubska|94": [
   51.087658,
   17.046458
@@ -2543,6 +2547,10 @@
   51.11923,
   16.994492
  ],
+ "wrocław|legnicka|57e": [
+  51.124809,
+  16.987586
+ ],
  "wrocław|lelewela": [
   51.103307,
   17.023071
@@ -2810,6 +2818,14 @@
  "wrocław|mennicza": [
   51.10606,
   17.035002
+ ],
+ "wrocław|metalowców": [
+  51.129873,
+  16.955059
+ ],
+ "wrocław|metalowców|29": [
+  51.131596,
+  16.955426
  ],
  "wrocław|mglista": [
   51.07032,
@@ -3265,6 +3281,10 @@
   51.062588,
   17.021366
  ],
+ "wrocław|orląt lwowskich": [
+  51.108375,
+  17.01901
+ ],
  "wrocław|orzechowa": [
   51.078571,
   17.043582
@@ -3523,6 +3543,10 @@
  "wrocław|pomorska|55": [
   51.121297,
   17.03122
+ ],
+ "wrocław|pomorska|8": [
+  51.11741,
+  17.031377
  ],
  "wrocław|pomorska|9": [
   51.116872,
@@ -4086,6 +4110,10 @@
   17.054211
  ],
  "wrocław|stanisława chudoby 16|16": null,
+ "wrocław|stanisława chudoby|5": [
+  51.09722,
+  17.054125
+ ],
  "wrocław|stanisława drabika": [
   51.059721,
   17.052338
@@ -4400,6 +4428,10 @@
   51.100274,
   17.046524
  ],
+ "wrocław|tadeusza kościuszki|120": [
+  51.100132,
+  17.046937
+ ],
  "wrocław|tadeusza kościuszki|146": [
   51.099391,
   17.048928
@@ -4648,6 +4680,7 @@
   16.989074
  ],
  "wrocław|wichrowa / ogródek": null,
+ "wrocław|wichrowa / ogródek|8": null,
  "wrocław|wichrowa|18": [
   51.076209,
   16.988456
