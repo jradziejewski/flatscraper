@@ -1,5 +1,4 @@
 {
- "morizon:mzn2048475360": null,
  "morizon:mzn2048487483": [
   "Kamienna",
   null
@@ -25,11 +24,8 @@
   null
  ],
  "morizon:mzn2048551511": null,
- "nieruchomosci:27125081": null,
- "nieruchomosci:27125946": [
-  "Powstańców Śląskich",
-  null
- ],
+ "morizon:mzn2048565625": null,
+ "nieruchomosci:27021854": null,
  "nieruchomosci:27169104": null,
  "nieruchomosci:27188792": [
   "Łaciarska",
@@ -49,16 +45,8 @@
   "Rodzinna",
   null
  ],
+ "nieruchomosci:27201044": null,
  "olx:1096207066": null,
- "otodom:68722206": [
-  "Młynarska",
-  "2A"
- ],
- "otodom:68722403": null,
- "otodom:68723036": [
-  "Pomorska",
-  null
- ],
  "otodom:68725861": null,
  "otodom:68725962": [
   "Solny",
@@ -68,9 +56,6 @@
   "Skarbowców",
   null
  ],
- "otodom:68726663": null,
- "otodom:68726673": null,
- "otodom:68726681": null,
  "otodom:68727053": null,
  "otodom:68727079": null,
  "otodom:68727149": [
