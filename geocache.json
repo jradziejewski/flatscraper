@@ -1183,6 +1183,10 @@
   51.057945,
   17.03255
  ],
+ "wrocław|generała stefana grota-roweckiego|119": [
+  51.056768,
+  17.031185
+ ],
  "wrocław|generała władysława sikorskiego": [
   51.114429,
   17.01939
@@ -1478,6 +1482,10 @@
   51.091169,
   17.045712
  ],
+ "wrocław|hubska|62": [
+  51.091595,
+  17.046029
+ ],
  "wrocław|hubska|62a": [
   51.091407,
   17.046065
@@ -1485,6 +1493,10 @@
  "wrocław|hubska|62b": [
   51.091215,
   17.046046
+ ],
+ "wrocław|hubska|71": [
+  51.089819,
+  17.044587
  ],
  "wrocław|hubska|72": [
   51.090547,
@@ -1622,6 +1634,10 @@
  "wrocław|jadwigi": [
   51.11297,
   17.03759
+ ],
+ "wrocław|jana czochralskiego|9": [
+  51.128305,
+  17.040561
  ],
  "wrocław|jana długosza|37": [
   51.133549,
@@ -3245,6 +3261,10 @@
   51.100901,
   17.11429
  ],
+ "wrocław|opalowa": [
+  51.048271,
+  17.01789
+ ],
  "wrocław|opoczyńska": [
   51.142325,
   16.889952
@@ -4851,6 +4871,7 @@
  "wrocław|wrocław, krzyki, gaj, rutkiewicz": null,
  "wrocław|wrocław, krzyki, powstańców śląskich": null,
  "wrocław|wrocław, krzyki, powstańców śląskich|74": null,
+ "wrocław|wrocław, księże małe, chorzowska": null,
  "wrocław|wrocław, nowy dwór, chociebuska, nowe": null,
  "wrocław|wrocław, stabłowice, lubomierska": null,
  "wrocław|wrocław, szczepin, szczepińska": null,
