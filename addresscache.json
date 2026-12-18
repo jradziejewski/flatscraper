@@ -27,10 +27,6 @@
  "morizon:mzn2048565625": null,
  "nieruchomosci:27021854": null,
  "nieruchomosci:27169104": null,
- "nieruchomosci:27188792": [
-  "Łaciarska",
-  "4B"
- ],
  "nieruchomosci:27193105": [
   "Szybka",
   null
@@ -47,21 +43,6 @@
  ],
  "nieruchomosci:27201044": null,
  "olx:1096207066": null,
- "otodom:68725861": null,
- "otodom:68725962": [
-  "Solny",
-  "16"
- ],
- "otodom:68726352": [
-  "Skarbowców",
-  null
- ],
- "otodom:68727053": null,
- "otodom:68727079": null,
- "otodom:68727149": [
-  "Biskupa Tomasza Pierwszego",
-  null
- ],
  "otodom:68727908": null,
  "otodom:68728111": [
   "Gorlicka",
@@ -156,5 +137,9 @@
   null
  ],
  "otodom:68747904": null,
- "otodom:68747919": null
+ "otodom:68747919": null,
+ "otodom:68749000": [
+  "Międzyleska",
+  null
+ ]
 }
