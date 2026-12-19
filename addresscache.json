@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048487483": [
-  "Kamienna",
-  null
- ],
  "morizon:mzn2048507215": [
   "Elizy Orzeszkowej",
   null
@@ -26,7 +22,6 @@
  "morizon:mzn2048551511": null,
  "morizon:mzn2048565625": null,
  "nieruchomosci:27021854": null,
- "nieruchomosci:27169104": null,
  "nieruchomosci:27193105": [
   "Szybka",
   null
@@ -43,16 +38,6 @@
  ],
  "nieruchomosci:27201044": null,
  "olx:1096207066": null,
- "otodom:68727908": null,
- "otodom:68728111": [
-  "Gorlicka",
-  null
- ],
- "otodom:68729088": [
-  "Jedności Narodowej",
-  "208"
- ],
- "otodom:68729336": null,
  "otodom:68729450": null,
  "otodom:68730314": [
   "Jodłowicka",
@@ -80,10 +65,6 @@
   null
  ],
  "otodom:68737266": null,
- "otodom:68738191": [
-  "Ignacego Chrzanowskiego",
-  null
- ],
  "otodom:68738285": null,
  "otodom:68739064": [
   "Legnicka",
@@ -144,6 +125,11 @@
  "otodom:68747919": null,
  "otodom:68749000": [
   "Międzyleska",
+  null
+ ],
+ "otodom:68749641": null,
+ "otodom:68749792": [
+  "Józefa Ignacego Kraszewskiego",
   null
  ]
 }
