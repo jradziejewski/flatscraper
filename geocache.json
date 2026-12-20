@@ -1129,6 +1129,10 @@
   51.097765,
   17.048942
  ],
+ "wrocław|generała ignacego prądzyńskiego|53": [
+  51.097774,
+  17.048199
+ ],
  "wrocław|generała ignacego prądzyńskiego|54": [
   51.097172,
   17.049169
@@ -2925,6 +2929,10 @@
  ],
  "wrocław|miedziana|38": null,
  "wrocław|miedziana|40": null,
+ "wrocław|miedziana|50": [
+  51.1011,
+  16.996984
+ ],
  "wrocław|miedziana|64": [
   51.102118,
   16.997494
@@ -3726,6 +3734,10 @@
   51.120019,
   16.998024
  ],
+ "wrocław|przedświt|9d": [
+  51.09622,
+  16.945063
+ ],
  "wrocław|przejazdowa": [
   51.147691,
   17.081178
@@ -4479,6 +4491,10 @@
   51.06531,
   16.993373
  ],
+ "wrocław|sąsiedzka|7": [
+  51.065116,
+  16.993173
+ ],
  "wrocław|słonimska|20": null,
  "wrocław|słonimskiego": [
   51.130561,
@@ -4705,6 +4721,10 @@
  "wrocław|walońska": [
   51.105612,
   17.05071
+ ],
+ "wrocław|walońska|10": [
+  51.103867,
+  17.050973
  ],
  "wrocław|walońska|12": [
   51.103757,
