@@ -21,6 +21,7 @@
  ],
  "morizon:mzn2048551511": null,
  "morizon:mzn2048565625": null,
+ "nieruchomosci:27000642": null,
  "nieruchomosci:27021854": null,
  "nieruchomosci:27098130": null,
  "nieruchomosci:27194685": [
@@ -113,5 +114,18 @@
  "otodom:68749792": [
   "Józefa Ignacego Kraszewskiego",
   null
+ ],
+ "otodom:68751283": [
+  "Klasztorna",
+  null
+ ],
+ "otodom:68751477": [
+  "Skrzydlata",
+  null
+ ],
+ "otodom:68751974": null,
+ "otodom:68752478": [
+  "Tęczowa",
+  "83U"
  ]
 }

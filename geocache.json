@@ -164,6 +164,10 @@
   51.064224,
   17.042469
  ],
+ "wrocław|asfaltowa 21": [
+  51.063517,
+  17.044153
+ ],
  "wrocław|augustowska": [
   51.152903,
   16.93196
@@ -240,6 +244,10 @@
  "wrocław|benedykta polaka": [
   51.112571,
   17.055926
+ ],
+ "wrocław|benedykta polaka|10": [
+  51.111702,
+  17.054468
  ],
  "wrocław|benedyktyńska": [
   51.115304,
@@ -955,6 +963,10 @@
   51.091814,
   17.01437
  ],
+ "wrocław|estońska": [
+  51.111385,
+  16.96159
+ ],
  "wrocław|eugeniusza gepperta": [
   51.108635,
   17.029729
@@ -987,6 +999,7 @@
   51.112622,
   17.121029
  ],
+ "wrocław|ferdynanda magellana|64": null,
  "wrocław|franklina delano roosevelta|1": null,
  "wrocław|frydeckiego": [
   51.137304,
@@ -1834,6 +1847,10 @@
   51.086117,
   17.048503
  ],
+ "wrocław|jesionowa|45": [
+  51.08788,
+  17.054744
+ ],
  "wrocław|jesionowa|47": [
   51.087903,
   17.055442
@@ -1853,6 +1870,10 @@
  "wrocław|joachima lelewela|9": [
   51.103072,
   17.022074
+ ],
+ "wrocław|jodłowa": [
+  51.111857,
+  17.037657
  ],
  "wrocław|jodłowicka": [
   51.169294,
@@ -2415,6 +2436,10 @@
  "wrocław|księcia witolda": [
   51.114506,
   17.02967
+ ],
+ "wrocław|księcia witolda|43": [
+  51.115313,
+  17.026684
  ],
  "wrocław|księcia witolda|48": [
   51.114963,
@@ -3806,6 +3831,10 @@
   51.158883,
   16.932894
  ],
+ "wrocław|raclawicka": [
+  51.081488,
+  17.000001
+ ],
  "wrocław|racławicka": [
   51.081372,
   16.999926
@@ -4088,6 +4117,10 @@
   51.068582,
   16.991504
  ],
+ "wrocław|skarbowców|69": [
+  51.073143,
+  16.994281
+ ],
  "wrocław|skarbowców|82": [
   51.071286,
   16.994566
@@ -4287,6 +4320,10 @@
   51.104748,
   17.043052
  ],
+ "wrocław|staromłyńska": [
+  51.115219,
+  17.039602
+ ],
  "wrocław|staszica": [
   51.123959,
   17.031274
@@ -4448,6 +4485,10 @@
  "wrocław|szarych szeregów": [
   51.061129,
   17.035135
+ ],
+ "wrocław|szczytnicka": [
+  51.113812,
+  17.051106
  ],
  "wrocław|szczęśliwa": [
   51.09861,
@@ -4668,6 +4709,10 @@
  "wrocław|tęczowa|83h": [
   51.10526,
   17.00891
+ ],
+ "wrocław|tęczowa|83u": [
+  51.105147,
+  17.007397
  ],
  "wrocław|tęczowa|85": [
   51.104186,
@@ -4898,6 +4943,10 @@
  "wrocław|wita stwosza|18": [
   51.109444,
   17.037193
+ ],
+ "wrocław|witkowska": [
+  51.148134,
+  16.986692
  ],
  "wrocław|witolda": [
   51.106629,
