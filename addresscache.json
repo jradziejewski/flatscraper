@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048507215": [
-  "Elizy Orzeszkowej",
-  null
- ],
  "morizon:mzn2048520542": [
   "Sycowska",
   null
@@ -37,16 +33,6 @@
  "nieruchomosci:27201044": null,
  "nieruchomosci:27205133": null,
  "olx:1096207066": null,
- "otodom:68734088": [
-  "Głogowska",
-  null
- ],
- "otodom:68734367": null,
- "otodom:68734837": null,
- "otodom:68736007": [
-  "Jesionowa",
-  null
- ],
  "otodom:68737266": null,
  "otodom:68738285": null,
  "otodom:68739064": [
@@ -127,5 +113,6 @@
  "otodom:68752478": [
   "Tęczowa",
   "83U"
- ]
+ ],
+ "otodom:68753766": null
 }
