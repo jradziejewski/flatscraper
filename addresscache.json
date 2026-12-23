@@ -19,13 +19,11 @@
  "morizon:mzn2048565625": null,
  "nieruchomosci:27000642": null,
  "nieruchomosci:27021854": null,
- "nieruchomosci:27098130": null,
  "nieruchomosci:27194685": [
   "Jesionowa",
   null
  ],
  "nieruchomosci:27196372": null,
- "nieruchomosci:27201044": null,
  "nieruchomosci:27205133": null,
  "nieruchomosci:27209971": null,
  "nieruchomosci:27210080": [
@@ -120,5 +118,13 @@
  "otodom:68755879": [
   "Stanisława Więckowskiego",
   null
+ ],
+ "otodom:68758594": [
+  "Młynarska",
+  "2A"
+ ],
+ "otodom:68758989": [
+  "Bogatyńska",
+  "14"
  ]
 }
