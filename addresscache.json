@@ -13,8 +13,15 @@
  ],
  "morizon:mzn2048551511": null,
  "morizon:mzn2048565625": null,
+ "nieruchomosci:26920854": null,
  "nieruchomosci:27021854": null,
  "nieruchomosci:27081778": null,
+ "nieruchomosci:27107028": null,
+ "nieruchomosci:27125946": [
+  "Powstańców Śląskich",
+  null
+ ],
+ "nieruchomosci:27169104": null,
  "nieruchomosci:27185220": null,
  "nieruchomosci:27193105": [
   "Szybka",
@@ -109,5 +116,13 @@
  "otodom:68758989": [
   "Bogatyńska",
   "14"
+ ],
+ "otodom:68762719": [
+  "Grecka",
+  null
+ ],
+ "otodom:68762801": [
+  "Bolesława Krzywoustego",
+  null
  ]
 }
