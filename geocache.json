@@ -1891,6 +1891,10 @@
   51.125229,
   16.961224
  ],
+ "wrocław|jerzego bajana|4": [
+  51.129318,
+  16.965966
+ ],
  "wrocław|jerzego bajana|42": [
   51.125459,
   16.963815
@@ -2132,6 +2136,7 @@
   51.061174,
   17.003859
  ],
+ "wrocław|kawalerzystów|4b": null,
  "wrocław|kazachstańska": [
   51.061772,
   17.075477
@@ -2196,6 +2201,10 @@
  "wrocław|kleczkowska": [
   51.127906,
   17.024987
+ ],
+ "wrocław|kleczkowska|49": [
+  51.128529,
+  17.024889
  ],
  "wrocław|klemensa janickiego|4": [
   51.10996,
@@ -3171,6 +3180,10 @@
  "wrocław|mongolski|3": [
   51.060439,
   17.081887
+ ],
+ "wrocław|monopolowa": [
+  51.117718,
+  17.107195
  ],
  "wrocław|mosiężna": [
   51.100337,
@@ -4440,6 +4453,10 @@
   51.090564,
   16.93725
  ],
+ "wrocław|stanisława kunickiego|59": [
+  51.093705,
+  16.939078
+ ],
  "wrocław|stanisława staszica|15": null,
  "wrocław|stanisława więckowskiego": [
   51.098417,
@@ -4831,9 +4848,17 @@
   51.070147,
   17.009014
  ],
+ "wrocław|tymiankowa": [
+  51.179874,
+  16.995021
+ ],
  "wrocław|tymiankowa|13": [
   51.177579,
   16.994907
+ ],
+ "wrocław|tymiankowa|9": [
+  51.176715,
+  16.995558
  ],
  "wrocław|tyrmanda": [
   51.103384,
