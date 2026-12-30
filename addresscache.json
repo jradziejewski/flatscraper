@@ -28,7 +28,6 @@
   null
  ],
  "nieruchomosci:27169104": null,
- "nieruchomosci:27185220": null,
  "nieruchomosci:27193105": [
   "Szybka",
   null
@@ -46,10 +45,6 @@
  "nieruchomosci:27213348": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68744241": [
-  "Jedności Narodowej",
-  null
- ],
  "otodom:68744814": null,
  "otodom:68745115": [
   "Krakowska",
@@ -119,5 +114,20 @@
  "otodom:68766895": [
   "Oławska",
   "28"
- ]
+ ],
+ "otodom:68768420": [
+  "Blizanowicka",
+  null
+ ],
+ "otodom:68768675": null,
+ "otodom:68768820": [
+  "Wojciecha Gersona",
+  "39A"
+ ],
+ "otodom:68768864": [
+  "Strachocińska",
+  null
+ ],
+ "otodom:68769471": null,
+ "otodom:68769472": null
 }
