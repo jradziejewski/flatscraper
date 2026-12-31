@@ -20,46 +20,26 @@
  "nieruchomosci:25206621": null,
  "nieruchomosci:25710205": null,
  "nieruchomosci:26920854": null,
+ "nieruchomosci:26939130": [
+  "Małopanewska",
+  null
+ ],
  "nieruchomosci:27021854": null,
- "nieruchomosci:27081778": null,
  "nieruchomosci:27107028": null,
  "nieruchomosci:27125946": [
   "Powstańców Śląskich",
   null
  ],
  "nieruchomosci:27169104": null,
- "nieruchomosci:27193105": [
-  "Szybka",
-  null
- ],
  "nieruchomosci:27194685": [
   "Jesionowa",
-  null
- ],
- "nieruchomosci:27205133": null,
- "nieruchomosci:27209971": null,
- "nieruchomosci:27210080": [
-  "Powstańców Śląskich",
   null
  ],
  "nieruchomosci:27213348": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68744814": null,
- "otodom:68745115": [
-  "Krakowska",
-  null
- ],
  "otodom:68746579": [
   "Wielka",
-  null
- ],
- "otodom:68746779": [
-  "Grecka",
-  null
- ],
- "otodom:68746813": [
-  "Bolesława Krzywoustego",
   null
  ],
  "otodom:68747194": [
@@ -130,5 +110,16 @@
  ],
  "otodom:68769471": null,
  "otodom:68769472": null,
- "otodom:68770049": null
+ "otodom:68770049": null,
+ "otodom:68770485": [
+  "Jarosława Iwaszkiewicza",
+  null
+ ],
+ "otodom:68770730": [
+  "Bobrza",
+  "10"
+ ],
+ "otodom:68770887": null,
+ "otodom:68770999": null,
+ "otodom:68771135": null
 }
