@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048528959": [
-  "Tadeusza Kościuszki",
-  null
- ],
  "morizon:mzn2048538646": [
   "Generała Józefa Bema",
   null
@@ -25,12 +21,10 @@
   null
  ],
  "nieruchomosci:27021854": null,
- "nieruchomosci:27107028": null,
  "nieruchomosci:27125946": [
   "Powstańców Śląskich",
   null
  ],
- "nieruchomosci:27169104": null,
  "nieruchomosci:27194685": [
   "Jesionowa",
   null
@@ -38,14 +32,6 @@
  "nieruchomosci:27213348": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68746579": [
-  "Wielka",
-  null
- ],
- "otodom:68747194": [
-  "Adama Uznańskiego",
-  "13"
- ],
  "otodom:68747904": null,
  "otodom:68747919": null,
  "otodom:68749000": [
@@ -121,5 +107,6 @@
  ],
  "otodom:68770887": null,
  "otodom:68770999": null,
- "otodom:68771135": null
+ "otodom:68771135": null,
+ "otodom:68771668": null
 }
