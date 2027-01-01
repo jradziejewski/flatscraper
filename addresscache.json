@@ -1,8 +1,4 @@
 {
- "morizon:mzn2048538646": [
-  "Generała Józefa Bema",
-  null
- ],
  "morizon:mzn2048542940": [
   "Łódzka",
   null
@@ -13,9 +9,9 @@
   "Generała Józefa Bema",
   null
  ],
+ "morizon:mzn2048612293": null,
  "nieruchomosci:25206621": null,
  "nieruchomosci:25710205": null,
- "nieruchomosci:26920854": null,
  "nieruchomosci:26939130": [
   "Małopanewska",
   null
@@ -32,13 +28,6 @@
  "nieruchomosci:27213348": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68747904": null,
- "otodom:68747919": null,
- "otodom:68749000": [
-  "Międzyleska",
-  null
- ],
- "otodom:68749641": null,
  "otodom:68749792": [
   "Józefa Ignacego Kraszewskiego",
   null
@@ -108,5 +97,10 @@
  "otodom:68770887": null,
  "otodom:68770999": null,
  "otodom:68771135": null,
- "otodom:68771668": null
+ "otodom:68771668": null,
+ "otodom:68772447": null,
+ "otodom:68772588": [
+  "Wielka",
+  null
+ ]
 }
