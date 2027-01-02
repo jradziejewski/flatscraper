@@ -10,8 +10,7 @@
   null
  ],
  "morizon:mzn2048612293": null,
- "nieruchomosci:25206621": null,
- "nieruchomosci:25710205": null,
+ "nieruchomosci:26920854": null,
  "nieruchomosci:26939130": [
   "Małopanewska",
   null
@@ -21,6 +20,14 @@
   "Powstańców Śląskich",
   null
  ],
+ "nieruchomosci:27174833": [
+  "Główna",
+  null
+ ],
+ "nieruchomosci:27178501": [
+  "Tęczowa",
+  null
+ ],
  "nieruchomosci:27194685": [
   "Jesionowa",
   null
@@ -28,20 +35,6 @@
  "nieruchomosci:27213348": null,
  "olx:1096207066": null,
  "otodom:63646793": null,
- "otodom:68749792": [
-  "Józefa Ignacego Kraszewskiego",
-  null
- ],
- "otodom:68751477": [
-  "Skrzydlata",
-  null
- ],
- "otodom:68751974": null,
- "otodom:68752478": [
-  "Tęczowa",
-  "83U"
- ],
- "otodom:68753766": null,
  "otodom:68755606": [
   "Angielska",
   null
@@ -102,5 +95,14 @@
  "otodom:68772588": [
   "Wielka",
   null
- ]
+ ],
+ "otodom:68772656": [
+  "Ignacego Łukasiewicza",
+  null
+ ],
+ "otodom:68772892": [
+  "Miedziana",
+  null
+ ],
+ "otodom:68773115": null
 }
